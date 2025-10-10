@@ -1,4 +1,4 @@
-# MDPI Loop Example (Anonymized)
+# Integrity Loop Example (Anonymized)
 
 **Objective:** Correct a fairness/automation exploit (0‑second actions) without triggering organizational collapse.
 
